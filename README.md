@@ -24,7 +24,7 @@ mode = "protected"
 auth_provider = "mcp-auth"
 
 [plugins.mcp-auth]
-source = "pypi:toolframe-mcp-auth==0.3.2"
+source = "pypi:toolframe-mcp-auth>=0.3.2,<0.4"
 enabled = true
 ```
 
