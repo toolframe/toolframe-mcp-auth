@@ -18,12 +18,12 @@ mode = "protected"
 auth_provider = "mcp-auth"
 
 [plugins.mcp-auth]
-source = "pypi:toolframe-mcp-auth==0.3.2"
+source = "pypi:toolframe-mcp-auth>=0.3.2,<0.4"
 enabled = true
 ```
 
-Apply configuration changes with `toolframe --home APP apply`. Core downloads
-the pinned package from PyPI and prepares its isolated environment.
+Apply configuration changes with `toolframe --home APP apply`. Core selects a
+compatible release from PyPI and prepares its isolated environment.
 Creating a key does not change public/protected mode. Protected MCP stays closed
 with no keys or when its auth provider is missing, disabled, reloading or failed.
 Local MCP clients also require credentials. Dashboard access has its own policy.
