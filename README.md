@@ -13,6 +13,8 @@
 Issue named, revocable bearer keys for Toolframe MCP clients.
 Each key grants explicit business scopes; only its digest is stored.
 
+[Toolframe Docs](https://toolframe.github.io/toolframe-docs/) · [Protect MCP with bearer keys](https://toolframe.github.io/toolframe-docs/plugins/mcp-auth/)
+
 ## Quick start
 
 Use Python 3.14+, SDK 0.4+, a SQL provider and FastMCP in a running Toolframe app.
